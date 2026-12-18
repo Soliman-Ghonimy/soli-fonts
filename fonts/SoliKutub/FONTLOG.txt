@@ -1,0 +1,70 @@
+FONTLOG for Soli Kutub 0.501
+============================
+
+Soli Kutub is an Arabic text font for mathematics and statistics books, made by Soliman Ghonimy
+(سليمان غنيمي) as a Modified Version of Noto Naskh Arabic (through Soli Naskh 0.400), under the SIL Open Font License 1.1.
+Home page and contact (Issues): https://github.com/Soliman-Ghonimy/soli-fonts
+
+0.501 (2026-12-18)
+- Metadata only, for public release: manufacturer and designer fields now name Soliman Ghonimy as the
+  author of the modifications, next to the original designers; the original vendors' IDs and web addresses
+  were removed (OS/2 vendor ID set to NONE); modification copyright added to the copyright string;
+  description (name ID 10) rewritten; Arabic manufacturer/designer names added; vendor and designer
+  URLs (name IDs 11, 12) set to https://github.com/Soliman-Ghonimy/soli-fonts.
+- No glyph, width, kerning, feature or metric changed (glyf, cmap, hmtx, GSUB, GPOS and GDEF are byte-identical
+  to the previous version). Embedding: fsType 0 (installable). OTS check passed.
+
+Soli Kutub shares its history up to 0.400 with Soli Naskh.
+
+History before 0.501 (as written at each version):
+
+This is a Modified Version of Noto Naskh Arabic, released under the SIL Open Font License 1.1 (see OFL.txt).
+
+Sources and copyright notices:
+- Noto Naskh Arabic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+- Greek letters and 14 symbols from Noto Serif: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+- 56 math symbols from Noto Sans Math: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/math)
+
+Changes in 0.100 (as Draft Naskh) and 0.200:
+- Renamed family (Regular and Bold static instances, weights 400 and 700).
+- Added 54 Greek letters and 70 math symbols (76 covered in total).
+- Vertical metrics: hhea/typo 950/-550 (1.50 em), USE_TYPO_METRICS on; win 1100/600 (1.70 em).
+- Removed TrueType hinting from the copied glyphs.
+- 0.200: family renamed to Soli Naskh; OS/2 Unicode and code page ranges updated (Greek declared).
+
+0.300 (2026-12-17)
+- Scaled Latin, Western digits, Greek, Cyrillic, Latin accents and the math symbols to 80% of their
+  previous size, so they match the Arabic body: Western digits now 0.575 em tall against 0.568 em for
+  the Arabic-Indic digits, and Latin x-height 0.429 em against 0.433 em for the Arabic heh.
+- Added 5 units of side bearing on each side of every scaled glyph (spacing for the smaller size).
+- Scaled the Latin kerning and the mark anchors of the scaled glyphs by the same ratio.
+- Arabic letters, Arabic digits and shared punctuation ( . , : ; ( ) [ ] ! ? / - * ) are unchanged;
+  U+0606 was decomposed so its radical keeps its old size.
+- OS/2 sxHeight 429, sCapHeight 571. Vertical metrics unchanged.
+
+0.400 (2026-12-17)
+- Added 63 characters missing from 0.300 that appear in the author's books or sit next to them:
+  ★ ☆ † ‡ • ‣ □ ■ ✓; superscripts ¹ ² ³ ⁰ ⁱ ⁴–⁹ ⁺ ⁻ ⁼ ⁽ ⁾ ⁿ ᵀ ᵗ; subscripts ₀–₉ ₊ ₋ ₌ ₍ ₎ ₐ ₑ ₒ ₓ ₔ ₕ ₖ ₗ ₘ ₙ ₚ ₛ ₜ ᵢ;
+  text math signs ∶ ∣ ⊤ ⋯ ⟶ ⟵ ∽.
+- Sources: Noto Serif (weight 400 for Regular, 700 for Bold) and Noto Sans Math (Regular), both SIL OFL 1.1.
+- New glyphs scaled to 80% with 5 units of side bearing on each side, the same as the 0.300 Latin.
+- No existing glyph changed. Family name unchanged, so documents set in 0.300 pick up 0.400 after reinstalling.
+
+0.500 (2026-12-18) — Soli Kutub (first release under this name)
+- Latin letters, Western digits, superscript/subscript digits and letters in U+2070-209F, % & @ # $,
+  and the Latin full stop (period.locl) redrawn from Noto Sans (SIL OFL 1.1, Copyright 2022 The Noto
+  Project Authors), weight 400 for Regular and 600 for Bold: letters at 78% (x-height 0.418 em),
+  digits at 80.5% (0.575 em tall, unchanged), 5 units of side bearing each side. Digits keep one width.
+- Greek, Cyrillic, math symbols, ᵀ ᵗ ᵢ and shared punctuation stay as in 0.400 (serif).
+- Latin kerning replaced by Noto Sans kerning (3166 pairs, scaled). Mark anchors on the redrawn
+  glyphs moved horizontally with the new widths.
+- Bold is now drawn at weight 600 (SemiBold) from the Noto Naskh Arabic Regular/Bold design,
+  still named Bold (weight class 700): alef stem 133 units against 102 in Regular (+31%; 0.400 Bold +46%).
+- Word space (U+0020 and U+00A0) 221 -> 190 units.
+- Decimal point: a full stop between two Western digits now takes the Latin full stop also in Arabic
+  text (rlig), so 2.53 no longer shows the low Arabic full stop. A full stop after Arabic text is unchanged.
+- Arabic glyphs in Regular unchanged. Vertical metrics unchanged. OTS check passed.
+- No outline taken or derived from Sakkal Majalla; only general proportions were measured.
+- Family renamed from Soli Naskh to Soli Kutub (all name records; files SoliKutub-*.ttf), so it installs
+  next to Soli Naskh. Soli Kutub starts from Soli Naskh 0.400; the history above is shared.
+  The comparison PDF (SoliKutub-vs-Sakkal.pdf) was rendered while the font was still called Soli Naskh 0.500.
