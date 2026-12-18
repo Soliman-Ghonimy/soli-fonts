@@ -1,0 +1,49 @@
+FONTLOG for Soli Amiri 0.102
+============================
+
+Soli Amiri is an Arabic text font for mathematics and statistics books, made by Soliman Ghonimy
+(سليمان غنيمي) as a Modified Version of Amiri 1.003, under the SIL Open Font License 1.1.
+Home page and contact (Issues): https://github.com/Soliman-Ghonimy/soli-fonts
+
+0.102 (2026-12-18)
+- Metadata only, for public release: manufacturer and designer fields now name Soliman Ghonimy as the
+  author of the modifications, next to the original designers; the original vendors' IDs and web addresses
+  were removed (OS/2 vendor ID set to NONE); modification copyright added to the copyright string;
+  description (name ID 10) rewritten; Arabic manufacturer/designer names added; vendor and designer
+  URLs (name IDs 11, 12) set to https://github.com/Soliman-Ghonimy/soli-fonts.
+- No glyph, width, kerning, feature or metric changed (glyf, cmap, hmtx, GSUB, GPOS and GDEF are byte-identical
+  to the previous version). Embedding: fsType 0 (installable). OTS check passed.
+
+History before 0.102 (as written at each version):
+
+This is a Modified Version of Amiri 1.003, released under the SIL Open Font License 1.1 (see OFL.txt).
+Amiri contains no Reserved Font Name, so the derived family may keep "Amiri" in its name.
+
+Sources and copyright notices:
+- Amiri 1.003 (fonts/ in https://github.com/aliftype/amiri): Copyright 2010-2022 The Amiri Project Authors.
+- Greek letters, superscripts/subscripts and text symbols from STIX Two Text (weight 400 for Regular,
+  700 for Bold; 91 and 99 glyphs) and 68 math symbols from STIX Two Math:
+  Copyright 2001-2021 The STIX Fonts Project Authors.
+- 17 symbols (★ ☆ ■ □ ✓ ‣ and similar) from Noto Serif: Copyright 2022 The Noto Project Authors.
+
+Changes in 0.100:
+- Family renamed to Soli Amiri (Regular and Bold).
+- Latin letters, Western digits, Latin punctuation-like signs and Amiri's own math signs scaled to 90%,
+  with 2 units of side bearing on each side; Latin kerning scaled by the same ratio (kerning restored
+  in Amiri 1.003 is kept). Arabic letters, Arabic digits and shared punctuation ( . , : ; ( ) [ ] ! ? / - * )
+  are unchanged; the Arabic cube/fourth root signs were decomposed so they keep their old size.
+- Added 176 characters to Regular and 184 to Bold: Greek, math operators, arrows, superscripts and
+  subscripts, and the symbols used in the author's books (★ ☆ ■ □ ✓ ℝ ℕ ℤ ℚ ℂ 𝔼 ...). New glyphs are
+  sized so their x-height matches the scaled Latin.
+- Bold: superscripts ⁰ ⁵-⁹ (absent in Amiri Bold) added from STIX Two Text Bold. Math operators in Bold
+  are the regular STIX Two Math shapes (no bold math source).
+- Windows line metrics (usWinAscent/Descent) reduced from 1850/910 to 1450/920 (2.76 em to 2.37 em);
+  this still covers fully vocalized text, apart from rare alef-hamza + shadda + tanween stacks.
+  hhea/typo metrics unchanged (1124/-634).
+- OS/2 Unicode ranges recalculated; Greek code page declared.
+- Amiri Italic and Bold Italic are not included in this version.
+
+0.101 (2026-12-18)
+- Decimal point fix: in Arabic text, a period between two Western digits (e.g. 0.0457, 1.1) now uses the
+  normal Latin dot instead of Amiri's large Arabic full stop. A sentence-final period keeps Amiri's Arabic shape.
+- Nothing else changed: checked on every line of the book text; the only differences from 0.100 are decimal dots.
