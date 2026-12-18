@@ -2,6 +2,8 @@
 
 # خطوط Soli
 
+[![DOI](https://zenodo.org/badge/github/1502379041.svg)](https://doi.org/10.5281/zenodo.25394682)
+
 عائلة خطوط عربية مفتوحة المصدر لكتب الرياضيات والإحصاء، أعدّها سليمان غنيمي. في كل خط حروف يونانية ورموز رياضية وأرقام عربية وغربية، والحروف اللاتينية فيه مصغّرة لتناسب حجم النص العربي.
 
 | الخط | الإصدار | الأساس | يناسب |
@@ -39,6 +41,14 @@
 - لا يوجد خط مائل (Italic).
 - علامات التشكيل اللاتينية المركّبة لا تُضبط دائمًا فوق الحروف اليونانية والرموز؛ اكتب مثل θ̂ وX̄ بمحرر المعادلات.
 
+## الاستشهاد
+
+إن استعملت هذه الخطوط في كتاب أو بحث، فيمكنك الاستشهاد بها هكذا:
+
+> Ghonimy, S. (2026). *Soli fonts: Arabic fonts for mathematics and statistics books* [Font family]. Zenodo. https://doi.org/10.5281/zenodo.25394682
+
+هذا الرقم يشير دائمًا إلى أحدث إصدار. أما الإصدار v2026.12.18 وحده فرقمه 10.5281/zenodo.25394685.
+
 ## الرخصة
 
 الخطوط مرخّصة برخصة SIL Open Font License 1.1 (ملف `OFL.txt`). يحق لك استعمالها وتضمينها في أي مستند، وبيع الكتب والملفات المكتوبة بها دون قيد. ويحق لك تعديلها وإعادة توزيعها بالرخصة نفسها. ولا يجوز بيع الخطوط وحدها.
@@ -60,6 +70,8 @@
 ---
 
 # Soli fonts
+
+[![DOI](https://zenodo.org/badge/github/1502379041.svg)](https://doi.org/10.5281/zenodo.25394682)
 
 An open-source family of Arabic fonts for mathematics and statistics books, made by Soliman Ghonimy. Each font has Greek letters, math symbols, and Arabic and Western digits, with Latin letters scaled to match the Arabic text.
 
@@ -97,6 +109,14 @@ LuaLaTeX is recommended over XeLaTeX, which can reverse decimal numbers in Arabi
 
 - No Italic.
 - Combining accents are not always placed well over Greek letters and symbols; write θ̂ or X̄ with the equation editor.
+
+## Citation
+
+If you use these fonts in a book or paper, please cite:
+
+> Ghonimy, S. (2026). *Soli fonts: Arabic fonts for mathematics and statistics books* [Font family]. Zenodo. https://doi.org/10.5281/zenodo.25394682
+
+This DOI always resolves to the latest release. Release v2026.12.18 alone has DOI 10.5281/zenodo.25394685.
 
 ## License
 
